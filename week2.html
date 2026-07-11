@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Week 2 · Research Buddy 🔎</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="week2">
+<div class="wrap">
+
+  <div class="topbar">
+    <a class="backlink" href="index.html">🏠 Home</a>
+    <span class="spacer"></span>
+    <span class="pill coral">WEEK 2</span>
+  </div>
+
+  <div class="topbar" style="gap:18px">
+    <span class="guru-here"></span>
+    <div class="speech">This week you become a <b>detective</b>, {{NAME}}! 🔎 Claude helps you find things out and compare them — like comparing {{TEAM}} and {{RIVAL}}!</div>
+  </div>
+
+  <div class="card panel-tip" style="text-align:center;padding:14px">
+    🎯 <b>This week's goal:</b> a {{TEAM}} vs {{RIVAL}} Poster! <a class="backlink" href="gallery.html#week2">👀 See an example first →</a>
+  </div>
+
+  <div class="card panel-tip">
+    <span class="pill yellow">📺 WATCH & LEARN</span>
+    <p class="watch-note">👨‍👩‍👧 Grown-up: preview first.</p>
+    <ul class="linklist">
+      <li><a href="https://www.youtube.com/results?search_query=how+to+use+claude+ai+to+research+a+topic" target="_blank"><span class="ic">▶️</span> Video: "Using Claude to research a topic"</a></li>
+      <li><a href="https://www.youtube.com/results?search_query=how+to+ask+ai+to+compare+two+things" target="_blank"><span class="ic">▶️</span> Video: "Asking AI to compare two things"</a></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>🔎 Claude the Research Buddy</h2>
+    <p>Sometimes you want to <b>find out</b> about something, or see how two things are <b>different</b>. Claude is brilliant at this. But remember the detective rule:</p>
+    <div class="panel-safe card" style="margin:14px 0">
+      <b>🕵️ Detective Rule:</b> Computers can be wrong or out of date! For <b>scores and news</b>, ask Claude to search the web, and double-check with a grown-up.
+    </div>
+    <div class="prompt">
+      <span class="label">Ask Claude to search</span>
+      <div class="text">Search the web and tell me 3 fun, true facts about the planet Jupiter for a kid. Say where you found them.</div>
+      <button class="copybtn">📋 Copy this prompt</button>
+    </div>
+  </div>
+
+  <div class="card panel-safe">
+    <span class="pill mint">🤖 REALITY CHECK</span>
+    <h2>Claude's Oops!</h2>
+    <p>Even super-smart Claude can make mistakes or <b>make things up</b>! A smart explorer always checks. This is called the <b>Verify-2 Rule</b>: for any important fact, find <b>2</b> places that agree.</p>
+    <div class="reveal">
+      <div class="reveal-q">How do I do the Verify-2 Rule? 👉 Tap</div>
+      <div class="reveal-a">1️⃣ Claude tells you a fact. 2️⃣ Ask Claude: <i>"Where did you find that? Please give me a website."</i> 3️⃣ Check a <b>second</b> kid-safe place (like Britannica Kids or Kiddle) with a grown-up. If both agree — it's probably true! ✅</div>
+    </div>
+    <div class="prompt">
+      <span class="label">Verify-2 prompt</span>
+      <div class="text">Tell me one amazing fact about tigers. Then tell me exactly where you found it, and give me a website a kid can check to make sure it's true.</div>
+      <button class="copybtn">📋 Copy this prompt</button>
+    </div>
+  </div>
+
+  <div class="card panel-do">
+    <span class="pill mint">🤸 BIG MISSION</span>
+    <h2>Compare {{TEAM}} vs {{RIVAL}}</h2>
+    <p>Let's find out how your favourite thing compares to another! Copy this to Claude:</p>
+    <div class="prompt">
+      <span class="label">Compare prompt</span>
+      <div class="text">Make a simple, kid-friendly comparison table of {{TEAM}} and {{RIVAL}}. Compare: a famous star from each, a cool move or step from each, where people perform them, and one fun fact about their history. Add a fun emoji for each row. Please search the web so it's up to date.</div>
+      <button class="copybtn">📋 Copy this prompt</button>
+    </div>
+    <div class="reveal">
+      <div class="reveal-q">What if I want to know who is "better"? 👉 Tap</div>
+      <div class="reveal-a">Ask Claude: <i>“Give me 3 reasons a fan might say {{TEAM}} is better, and 3 reasons for {{RIVAL}}.”</i> There's no single right answer here — that's what makes it fun! You decide. 😄</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="pill blue">🎓 LEARN A NEW SKILL</span>
+    <h2>Claude is your coach</h2>
+    <p>Pick something YOU want to learn — a cartwheel, drawing a cat, a song on the recorder, or anything else! Claude will make you a step-by-step plan!</p>
+    <div class="prompt">
+      <span class="label">Coach prompt</span>
+      <div class="text">Be my friendly coach. I want to learn how to do a cartwheel. Teach me in 5 easy steps for a beginner kid. After each step, wait and cheer me on. Keep it short and fun!</div>
+      <button class="copybtn">📋 Copy this prompt</button>
+    </div>
+    <p class="watch-note">💡 Swap "cartwheel" for anything you want to learn!</p>
+  </div>
+
+  <div class="card">
+    <h2>🧠 Mini Quiz</h2>
+    <div class="quiz" data-yes="You're a real detective now!">
+      <p><b>Claude tells you the score from a gymnastics competition yesterday. What should you do?</b></p>
+      <button class="opt">Believe it no matter what</button>
+      <button class="opt" data-correct="true">Ask it to search the web AND check with a grown-up</button>
+      <button class="opt">Close the computer forever</button>
+      <div class="feedback"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>✅ My Missions</h2>
+    <div class="progress-wrap"><div class="progress-bar"></div></div>
+    <div class="mission"><input type="checkbox" id="w2m1"><label for="w2m1">I asked Claude to research a fun fact 🔎</label></div>
+    <div class="mission"><input type="checkbox" id="w2m6"><label for="w2m6">I used the Verify-2 Rule to fact-check ✅✅</label></div>
+    <div class="mission"><input type="checkbox" id="w2m2"><label for="w2m2">I compared {{TEAM}} vs {{RIVAL}} 🤸</label></div>
+    <div class="mission"><input type="checkbox" id="w2m3"><label for="w2m3">I picked a new skill and got a step-by-step plan 🎓</label></div>
+    <div class="mission"><input type="checkbox" id="w2m4"><label for="w2m4">I got the quiz right 🧠</label></div>
+    <div class="mission"><input type="checkbox" id="w2m5"><label for="w2m5">I finished my comparison poster (below) ⭐</label></div>
+  </div>
+
+  <div class="card deliverable">
+    <span class="pill coral">🏆 WEEK 2 PRIZE</span>
+    <h2>Your {{TEAM}} vs {{RIVAL}} Poster</h2>
+    <p>Turn your research into a poster to show your friends!</p>
+    <div class="prompt">
+      <span class="label">Deliverable prompt</span>
+      <div class="text">Using our {{TEAM}} vs {{RIVAL}} comparison, write it out as a colourful poster with a big title, the comparison table, and one "Did you know?" fun fact at the bottom. Use lots of emojis so I can draw or print it.</div>
+      <button class="copybtn">📋 Copy this prompt</button>
+    </div>
+    <p>🖨️ Print it or copy it onto paper with your own drawings!</p>
+  </div>
+
+  <div class="card panel-grown">
+    <span class="pill purple">👨‍👩‍👧 GROWN-UP CORNER</span>
+    <p>Great week to teach <b>healthy skepticism</b>: AI can be confidently wrong. Model asking "how do you know that?" and checking a second source. This is one of the most valuable life skills in the whole course.</p>
+  </div>
+
+  <div style="text-align:center;margin-top:24px">
+    <a class="btn btn-big purple" href="week3.html">Next: Week 3 — Planner & Maker 🎨</a>
+  </div>
+
+  <div class="foot">Week 2 of 4 · {{GURU}} · Claude Academy</div>
+</div>
+
+<div class="sticker-pop" id="stickerPop">
+  <div class="sticker-card">
+    <div class="big">🔎</div>
+    <h2 class="fun">Week 2 complete!</h2>
+    <p>Super sleuthing, {{NAME}}! You earned <b>⭐⭐⭐</b>.</p>
+    <button class="btn green" onclick="hideSticker()">Yay! 🎉</button>
+  </div>
+</div>
+
+<script src="config.js"></script>
+<script src="academy.js"></script>
+</body>
+</html>

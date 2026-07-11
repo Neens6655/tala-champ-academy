@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>See What You'll Build! 🎁</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  /* Mock preview styling (unique to this page) */
+  .mock { border-radius:16px; padding:16px; background:#F8F1FB; border:3px solid #ece0f5; margin-top:10px; }
+  .mock h4 { margin:0 0 8px; font-family:var(--font-fun); }
+  .mockrow { display:flex; justify-content:space-between; border-bottom:2px dashed #ddd0e8; padding:6px 0; }
+  .browser { border:3px solid var(--ink); border-radius:12px; overflow:hidden; background:#fff; }
+  .browser .bar { background:var(--ink); padding:6px 10px; display:flex; gap:6px; align-items:center; }
+  .browser .dot { width:10px; height:10px; border-radius:50%; }
+  .browser .body { padding:16px; text-align:center; }
+  .tagline { font-size:15px; color:#6b7280; }
+</style>
+</head>
+<body data-page="gallery">
+<div class="wrap">
+
+  <div class="topbar">
+    <a class="backlink" href="index.html">🏠 Home</a>
+    <span class="spacer"></span>
+    <span class="pill yellow">SNEAK PEEK</span>
+  </div>
+
+  <div class="topbar" style="gap:18px">
+    <span class="guru-here"></span>
+    <div class="speech">Curious what you'll make, {{NAME}}? 🎁 Here's a sneak peek of your prizes — <b>before</b> you build them. Cool, right?</div>
+  </div>
+
+  <!-- WEEK 1 PREVIEW -->
+  <div class="card" id="week1">
+    <span class="pill blue">WEEK 1 PRIZE</span>
+    <h2>Your "All About Tala" card</h2>
+    <p class="tagline">You'll answer fun questions and Claude turns them into this:</p>
+    <div class="mock" style="text-align:center">
+      <div style="font-size:44px">😄</div>
+      <h4 style="font-size:22px">All About {{NAME}}!</h4>
+      <div class="mockrow"><span>🤸 Favourite gymnastics move</span><b>Cartwheel</b></div>
+      <div class="mockrow"><span>🎵 Favourite song</span><b>My dance tune</b></div>
+      <div class="mockrow"><span>🎨 Favourite colour</span><b>Pink</b></div>
+      <div class="mockrow"><span>🐰 Favourite animal</span><b>Bunny</b></div>
+    </div>
+    <a class="btn blue" href="week1.html">Build this in Week 1 →</a>
+  </div>
+
+  <!-- WEEK 2 PREVIEW -->
+  <div class="card" id="week2">
+    <span class="pill coral">WEEK 2 PRIZE</span>
+    <h2>Your {{TEAM}} vs {{RIVAL}} Poster</h2>
+    <p class="tagline">You'll research and compare two things you love into a poster like this:</p>
+    <div class="mock">
+      <h4 style="text-align:center;font-size:22px">🤸 {{TEAM}} vs {{RIVAL}} 🩰</h4>
+      <div class="mockrow"><b>{{TEAM}}</b><span>vs</span><b>{{RIVAL}}</b></div>
+      <div class="mockrow"><span>🎨 Colours</span><span>vs</span><span>🎨 Colours</span></div>
+      <div class="mockrow"><span>🌟 Famous star</span><span>vs</span><span>🌟 Famous star</span></div>
+      <div class="mockrow"><span>🏅 Medals</span><span>vs</span><span>🏅 Medals</span></div>
+      <p style="text-align:center;margin:8px 0 0"><i>Did you know? ⭐ ...</i></p>
+    </div>
+    <a class="btn coral" href="week2.html">Build this in Week 2 →</a>
+  </div>
+
+  <!-- WEEK 3 PREVIEW -->
+  <div class="card" id="week3">
+    <span class="pill purple">WEEK 3 PRIZE</span>
+    <h2>Your Maker Book</h2>
+    <p class="tagline">A booklet with your trip, your business, and your catalog:</p>
+    <div class="mock" style="text-align:center">
+      <div style="font-size:40px">📔</div>
+      <h4 style="font-size:22px">{{NAME}}'s Maker Book</h4>
+      <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:8px">
+        <span class="pill mint">✈️ {{TRIP}} Trip</span>
+        <span class="pill yellow">🎨 {{BIZ}} Plan</span>
+        <span class="pill coral">🖼️ Catalog</span>
+      </div>
+    </div>
+    <a class="btn purple" href="week3.html">Build this in Week 3 →</a>
+  </div>
+
+  <!-- WEEK 4 PREVIEW -->
+  <div class="card" id="week4">
+    <span class="pill mint">WEEK 4 PRIZE</span>
+    <h2>Your very own Art Page!</h2>
+    <p class="tagline">Claude writes the code — you get a real page to share, like this:</p>
+    <div class="browser">
+      <div class="bar">
+        <span class="dot" style="background:#E0527A"></span>
+        <span class="dot" style="background:#F0A93E"></span>
+        <span class="dot" style="background:#3FBE8B"></span>
+        <span style="color:#fff;font-size:12px;margin-left:8px">my-art-page.html</span>
+      </div>
+      <div class="body">
+        <div style="font-size:40px">🖼️</div>
+        <h4 style="font-size:26px;color:var(--blue)">Hi, I'm {{NAME}}!</h4>
+        <p>I love gymnastics, art, and music 🎨🎵</p>
+        <span class="pill coral">My favourite move: a cartwheel!</span>
+      </div>
+    </div>
+    <a class="btn green" href="week4.html">Build this in Week 4 →</a>
+  </div>
+
+  <!-- COOL PROJECTS -->
+  <div class="card panel-do">
+    <span class="pill mint">🌍 COOL STUFF TO EXPLORE</span>
+    <h2>Amazing things people built with AI &amp; code</h2>
+    <p class="watch-note">👨‍👩‍👧 Grown-up: open these together — they're fun AND they teach you how AI really works!</p>
+    <ul class="linklist">
+      <li><a href="creator-lab.html"><span class="ic">✨</span> Creator Lab — make MAGIC art &amp; music with a grown-up!</a></li>
+      <li><a href="https://quickdraw.withgoogle.com/" target="_blank"><span class="ic">✏️</span> Quick, Draw! — you doodle, an AI tries to guess it (see how AI learns!)</a></li>
+      <li><a href="https://teachablemachine.withgoogle.com/" target="_blank"><span class="ic">🎓</span> Teachable Machine — train your OWN little AI in the browser</a></li>
+      <li><a href="https://research.google.com/semantris/" target="_blank"><span class="ic">🕹️</span> Semantris — a word game where an AI is your opponent</a></li>
+      <li><a href="https://scratch.mit.edu/" target="_blank"><span class="ic">🐱</span> Scratch — build your own games and animations (made for kids)</a></li>
+      <li><a href="https://code.org/" target="_blank"><span class="ic">💡</span> Code.org — fun puzzles that teach you to code</a></li>
+    </ul>
+    <div class="reveal">
+      <div class="reveal-q">🎓 Why is "Teachable Machine" so cool? 👉 Tap</div>
+      <div class="reveal-a">You show it examples (like happy faces vs sad faces) and it <b>learns from your examples</b> — exactly how big AIs learn! And if you give it silly or unfair examples, it learns silly or unfair things. That's why <b>good data matters</b> — just like you learned in Smart &amp; Safe! 🗑️➡️🧠</div>
+    </div>
+  </div>
+
+  <div style="text-align:center;margin-top:24px">
+    <a class="btn btn-big blue" href="index.html">🏠 Back to my Academy</a>
+  </div>
+
+  <div class="foot">See What You'll Build · {{GURU}} · Claude Academy</div>
+</div>
+
+<script src="config.js"></script>
+<script src="academy.js"></script>
+</body>
+</html>

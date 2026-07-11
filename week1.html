@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Week 1 · Meet Claude 🤝</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="week1">
+<div class="wrap">
+
+  <div class="topbar">
+    <a class="backlink" href="index.html">🏠 Home</a>
+    <span class="spacer"></span>
+    <span class="pill blue">WEEK 1</span>
+  </div>
+
+  <div class="topbar" style="gap:18px">
+    <span class="guru-here"></span>
+    <div class="speech">Welcome, {{NAME}}! This week we wake up Claude and learn to talk to it. It's like texting a very clever friend who loves to help. 🤖</div>
+  </div>
+
+  <div class="card panel-tip" style="text-align:center;padding:14px">
+    🎯 <b>This week's goal:</b> your own "All About Me" page! <a class="backlink" href="gallery.html#week1">👀 See an example first →</a>
+  </div>
+
+  <!-- SIMULATED CLAUDE — instant win before real setup -->
+  <div class="card">
+    <span class="pill coral">✨ TRY IT RIGHT NOW</span>
+    <h2>Say hi to a pretend Claude!</h2>
+    <p>This is a <b>practice</b> Claude so you can see how it works. Tap a button! 👇</p>
+    <div class="simchat" id="sim">
+      <div class="log"></div>
+      <div class="row">
+        <button class="try" data-key="hi" data-msg="Hi Claude! My name is Tala.">👋 Say hi</button>
+        <button class="try" data-key="joke" data-msg="Tell me a gymnastics joke!">😂 Ask for a joke</button>
+        <button class="try" data-key="dino" data-msg="Tell me a unicorn gymnastics story.">🦄 Ask for a story</button>
+      </div>
+    </div>
+    <p class="watch-note" style="margin-top:12px">🎉 See how easy that was? Now let's set up the <b>real</b> Claude below!</p>
+  </div>
+
+  <!-- WATCH & LEARN -->
+  <div class="card panel-tip">
+    <span class="pill yellow">📺 WATCH & LEARN</span>
+    <h2>Grown-up presses play</h2>
+    <p class="watch-note">👨‍👩‍👧 Grown-up: watch it first, then watch together.</p>
+    <ul class="linklist">
+      <li><a href="https://www.youtube.com/results?search_query=what+is+claude+ai+explained+for+beginners" target="_blank"><span class="ic">▶️</span> Video: "What is Claude AI?" (beginner)</a></li>
+      <li><a href="https://www.youtube.com/results?search_query=how+to+install+claude+desktop+app+tutorial" target="_blank"><span class="ic">▶️</span> Video: "How to install the Claude Desktop app"</a></li>
+    </ul>
+  </div>
+
+  <!-- SETUP -->
+  <div class="card">
+    <h2>🛠️ Step 1 — Set up Claude</h2>
+    <p>Do this part <b>with your grown-up</b> (they need to log in).</p>
+    <ol class="steps">
+      <li>Open <b>claude.ai</b> in a web browser, or download the app.</li>
+      <li>A grown-up signs in with their account (Claude is for ages 18+, so it's their login).</li>
+      <li>You'll see a big empty box at the bottom. That's where you <b>type your message</b> to Claude.</li>
+      <li>Type <b>“Hi Claude!”</b> and press Enter. Claude will say hi back. You did it! 🎉</li>
+    </ol>
+    <ul class="linklist">
+      <li><a href="https://claude.ai" target="_blank"><span class="ic">🌐</span> Open Claude in the browser — claude.ai</a></li>
+      <li><a href="https://claude.ai/download" target="_blank"><span class="ic">💻</span> Get the Claude Desktop app — claude.ai/download</a></li>
+    </ul>
+  </div>
+
+  <!-- WHAT IS IT -->
+  <div class="card">
+    <h2>🤔 Step 2 — What IS Claude?</h2>
+    <p>Claude is an <b>AI helper</b>. You tell it what you want in normal words, and it helps you: it can explain things, tell stories, plan trips, make pictures, and more.</p>
+    <div class="reveal">
+      <div class="reveal-q">Is Claude alive like a person? 👉 Tap to find out</div>
+      <div class="reveal-a">No! Claude is a clever computer program. It's <b>not</b> a real person and doesn't have feelings — but it's very good at helping. Always double-check important facts with a grown-up, because computers can make mistakes too.</div>
+    </div>
+    <div class="reveal">
+      <div class="reveal-q">Can Claude do my homework FOR me? 👉 Tap</div>
+      <div class="reveal-a">It can <b>help you learn</b>, but copying isn't learning! Use Claude like a tutor: ask it to <i>explain</i>, not to do it all for you. That's how you get smarter. 🧠</div>
+    </div>
+  </div>
+
+  <!-- HOW TO ASK -->
+  <div class="card panel-do">
+    <span class="pill mint">SUPER POWER</span>
+    <h2>🗣️ Step 3 — How to ask good questions</h2>
+    <p>The secret to Claude is <b>saying exactly what you want</b>. More details = better help. Try these! Tap <b>Copy</b>, then paste into Claude.</p>
+
+    <div class="prompt">
+      <span class="label">Try me 1</span>
+      <div class="text">Explain how rainbows are made, but explain it like I'm 8 years old. Use fun examples!</div>
+      <button class="copybtn">📋 Copy this prompt</button>
+    </div>
+
+    <div class="prompt">
+      <span class="label">Try me 2</span>
+      <div class="text">Tell me a short, funny bedtime story about a unicorn who loves to dance. Make it 6 sentences.</div>
+      <button class="copybtn">📋 Copy this prompt</button>
+    </div>
+
+    <div class="prompt">
+      <span class="label">Try me 3</span>
+      <div class="text">I'm learning about space. Ask me 3 fun quiz questions, one at a time, and tell me if I'm right.</div>
+      <button class="copybtn">📋 Copy this prompt</button>
+    </div>
+
+    <h3>🌟 The MAGIC rule (your secret weapon!)</h3>
+    <p>The best prompts use <b>MAGIC</b>. Tap the <b>✨ MAGIC rule</b> button (bottom-right of the screen) any time to see it! Here's the short version:</p>
+    <div class="magic-row"><span class="big">M</span><div><b>Me</b> — who should Claude be? <i>"Be a friendly coach."</i></div></div>
+    <div class="magic-row"><span class="big">A</span><div><b>Ask</b> — what do you want? <i>"Teach me a cartwheel."</i></div></div>
+    <div class="magic-row"><span class="big">G</span><div><b>Guide</b> — how? <i>"In 5 easy steps."</i></div></div>
+    <div class="magic-row"><span class="big">I</span><div><b>Include</b> — extra info. <i>"I'm 7 years old."</i></div></div>
+    <div class="magic-row"><span class="big">C</span><div><b>Check</b> — ask Claude to check. <i>"Make sure it's true."</i></div></div>
+
+    <h3 style="margin-top:20px">💪 Prompt Power-Up!</h3>
+    <p>See how MAGIC makes Claude's answer better:</p>
+    <div class="reveal">
+      <div class="reveal-q">😐 Weak: "dance" 👉 Tap to power it up</div>
+      <div class="reveal-a">😎 <b>MAGIC:</b> "Be a fun teacher (M), tell me about famous ballet dancers (A), in 3 short facts (G), for a kid who loves to dance (I), and make sure they're true (C)." — Way better answer!</div>
+    </div>
+  </div>
+
+  <!-- QUIZ -->
+  <div class="card">
+    <h2>🧠 Mini Quiz</h2>
+    <div class="quiz" data-yes="You're ready to be a Claude pro!">
+      <p><b>Which question will get the BEST answer from Claude?</b></p>
+      <button class="opt">"dog"</button>
+      <button class="opt" data-correct="true">"Tell me 3 fun facts about dogs for a kid, with an emoji for each."</button>
+      <button class="opt">"stuff about animals maybe"</button>
+      <div class="feedback"></div>
+    </div>
+  </div>
+
+  <!-- MISSIONS -->
+  <div class="card">
+    <h2>✅ My Missions</h2>
+    <div class="progress-wrap"><div class="progress-bar"></div></div>
+    <div class="mission"><input type="checkbox" id="w1m1"><label for="w1m1">I opened Claude and said hi 👋</label></div>
+    <div class="mission"><input type="checkbox" id="w1m2"><label for="w1m2">I copied a "Try me" prompt and pasted it 📋</label></div>
+    <div class="mission"><input type="checkbox" id="w1m3"><label for="w1m3">I asked Claude to explain something like I'm 7 🌈</label></div>
+    <div class="mission"><input type="checkbox" id="w1m4"><label for="w1m4">I got the quiz right 🧠</label></div>
+    <div class="mission"><input type="checkbox" id="w1m5"><label for="w1m5">I finished my "All About {{NAME}}" page (below) ⭐</label></div>
+  </div>
+
+  <!-- DELIVERABLE -->
+  <div class="card deliverable">
+    <span class="pill coral">🏆 WEEK 1 PRIZE</span>
+    <h2>Make your "All About {{NAME}}" page!</h2>
+    <p>Ask Claude to help you write a fun page about yourself. Copy this and fill in the blanks when Claude asks:</p>
+    <div class="prompt">
+      <span class="label">Deliverable prompt</span>
+      <div class="text">Help me make a fun "All About Me" poster. Ask me one question at a time (my favourite gymnastics move, my favourite song, my favourite colour, and my favourite animal). Then write it all out with sparkly emojis so I can show my family.</div>
+      <button class="copybtn">📋 Copy this prompt</button>
+    </div>
+    <p>🖨️ When it's done, a grown-up can help you print it or take a screenshot. That's your first prize!</p>
+  </div>
+
+  <div class="card panel-grown">
+    <span class="pill purple">👨‍👩‍👧 GROWN-UP CORNER</span>
+    <p>This week is about comfort and safety. Log in with your account, sit beside {{NAME}}, and reinforce the golden rule: <b>never type real personal details</b> (full name, address, school, passwords). Celebrate the "All About Me" page loudly — the win matters more than the content.</p>
+  </div>
+
+  <div style="text-align:center;margin-top:24px">
+    <a class="btn btn-big green" href="week2.html">Next: Week 2 — Research Buddy 🔎</a>
+  </div>
+
+  <div class="foot">Week 1 of 4 · {{GURU}} · Claude Academy</div>
+</div>
+
+<!-- Sticker celebration -->
+<div class="sticker-pop" id="stickerPop">
+  <div class="sticker-card">
+    <div class="big">🏅</div>
+    <h2 class="fun">Week 1 complete!</h2>
+    <p>Amazing work, {{NAME}}! You earned <b>⭐⭐⭐</b>.</p>
+    <button class="btn green" onclick="hideSticker()">Yay! 🎉</button>
+  </div>
+</div>
+
+<script src="config.js"></script>
+<script src="academy.js"></script>
+</body>
+</html>

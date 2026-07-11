@@ -1,0 +1,803 @@
+/* =======================================================================
+   TALA'S CLAUDE ACADEMY — PLAYFUL STYLES
+   Bright, rounded, big-tap, kid-friendly. (Not ZGNAL Bauhaus — on purpose.)
+   ======================================================================= */
+
+:root {
+  --blue: #3d5fe0;
+  --yellow: #f0a93e;
+  --coral: #e0527a;
+  --mint: #3ec6bd;
+  --purple: #9b6bd9;
+  --green: #3fbe8b;
+  --ink: #3a2e4d;
+  --cream: #fff6f2;
+  --white: #ffffff;
+  --shadow: 0 8px 0 rgba(58, 46, 77, 0.15);
+  --shadow-lift: 0 12px 24px rgba(58, 46, 77, 0.18);
+  --radius: 24px;
+  --font-fun: "Fredoka", "Baloo 2", "Trebuchet MS", "Comic Sans MS", sans-serif;
+  --font-read: "Nunito", "Trebuchet MS", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-read);
+  font-size: 19px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--cream);
+  background-image:
+    radial-gradient(
+      circle at 12% 18%,
+      rgba(62, 198, 189, 0.16),
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at 88% 12%,
+      rgba(240, 169, 62, 0.18),
+      transparent 42%
+    ),
+    radial-gradient(
+      circle at 78% 88%,
+      rgba(155, 107, 217, 0.15),
+      transparent 45%
+    ),
+    radial-gradient(
+      circle at 25% 90%,
+      rgba(224, 82, 122, 0.14),
+      transparent 42%
+    );
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+.fun {
+  font-family: var(--font-fun);
+  letter-spacing: 0.3px;
+}
+
+/* ---------- Layout ---------- */
+.wrap {
+  max-width: 940px;
+  margin: 0 auto;
+  padding: 24px 18px 80px;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 14px 20px;
+  margin-bottom: 24px;
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.topbar .brand {
+  font-family: var(--font-fun);
+  font-size: 24px;
+  font-weight: 700;
+}
+.topbar .spacer {
+  flex: 1;
+}
+
+.backlink {
+  text-decoration: none;
+  font-weight: 800;
+  color: var(--blue);
+  background: #fdeaf3;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-family: var(--font-fun);
+}
+.backlink:hover {
+  background: #f9d9e8;
+}
+
+/* ---------- Mascot ---------- */
+.mascot {
+  width: 84px;
+  height: 84px;
+  flex: none;
+}
+.mascot-big {
+  width: 140px;
+  height: 140px;
+}
+.speech {
+  position: relative;
+  background: var(--white);
+  border: 4px solid var(--yellow);
+  border-radius: 22px;
+  padding: 16px 20px;
+  font-size: 20px;
+  font-weight: 700;
+  box-shadow: var(--shadow);
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  text-align: center;
+  padding: 30px 20px 10px;
+}
+.hero h1 {
+  font-size: clamp(34px, 6vw, 56px);
+  margin: 12px 0 6px;
+}
+.hero p {
+  font-size: 22px;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+/* ---------- Cards & panels ---------- */
+.card {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 24px 26px;
+  margin: 20px 0;
+  box-shadow: var(--shadow);
+}
+.card h2 {
+  margin-top: 0;
+  font-size: 30px;
+}
+.card h3 {
+  font-size: 23px;
+  margin: 22px 0 8px;
+}
+
+.panel-tip {
+  background: #fff3de;
+  border-left: 8px solid var(--yellow);
+}
+.panel-safe {
+  background: #e4faf7;
+  border-left: 8px solid var(--mint);
+}
+.panel-grown {
+  background: #f5eefb;
+  border-left: 8px solid var(--purple);
+}
+.panel-do {
+  background: #e7f9ef;
+  border-left: 8px solid var(--green);
+}
+
+.pill {
+  display: inline-block;
+  font-family: var(--font-fun);
+  font-weight: 700;
+  padding: 4px 14px;
+  border-radius: 999px;
+  font-size: 15px;
+  color: var(--white);
+  margin-bottom: 8px;
+}
+.pill.blue {
+  background: var(--blue);
+}
+.pill.coral {
+  background: var(--coral);
+}
+.pill.mint {
+  background: #0e9c93;
+}
+.pill.purple {
+  background: var(--purple);
+}
+.pill.yellow {
+  background: #c98a2e;
+}
+
+/* ---------- Week map (hub) ---------- */
+.weekgrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 20px;
+}
+.weekcard {
+  display: block;
+  text-decoration: none;
+  color: var(--ink);
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 22px;
+  box-shadow: var(--shadow);
+  border: 4px solid transparent;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease,
+    border-color 0.15s ease;
+}
+.weekcard:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lift);
+  border-color: var(--yellow);
+}
+.weekcard .num {
+  font-family: var(--font-fun);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--blue);
+}
+.weekcard .emoji {
+  font-size: 46px;
+  display: block;
+  margin: 6px 0;
+}
+.weekcard h3 {
+  margin: 4px 0;
+  font-size: 22px;
+}
+.weekcard .stars {
+  font-size: 22px;
+  letter-spacing: 2px;
+  margin-top: 8px;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  font-family: var(--font-fun);
+  font-weight: 700;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+  border-radius: 999px;
+  padding: 12px 24px;
+  color: var(--white);
+  background: var(--blue);
+  box-shadow: 0 5px 0 rgba(0, 0, 0, 0.15);
+  transition: transform 0.08s ease;
+}
+.btn:hover {
+  filter: brightness(1.05);
+}
+.btn:active {
+  transform: translateY(4px);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.15);
+}
+.btn.coral {
+  background: var(--coral);
+}
+.btn.green {
+  background: var(--green);
+}
+.btn.purple {
+  background: var(--purple);
+}
+.btn.yellow {
+  background: #d99a3d;
+}
+.btn-big {
+  font-size: 22px;
+  padding: 16px 34px;
+}
+
+/* ---------- Copy-a-prompt card ---------- */
+.prompt {
+  background: #3a2258;
+  color: #f5e9ff;
+  border-radius: 18px;
+  padding: 18px 20px;
+  margin: 14px 0;
+  font-size: 18px;
+  line-height: 1.5;
+  position: relative;
+}
+.prompt .label {
+  font-family: var(--font-fun);
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--yellow);
+  display: block;
+  margin-bottom: 8px;
+}
+.prompt .text {
+  font-family: "Nunito", sans-serif;
+}
+.copybtn {
+  margin-top: 14px;
+  font-family: var(--font-fun);
+  font-weight: 700;
+  background: var(--yellow);
+  color: #3a2a00;
+  border: none;
+  border-radius: 999px;
+  padding: 9px 18px;
+  cursor: pointer;
+  font-size: 16px;
+}
+.copybtn.done {
+  background: var(--green);
+  color: #fff;
+}
+
+/* ---------- Reveal ---------- */
+.reveal-q {
+  cursor: pointer;
+  user-select: none;
+  font-weight: 800;
+  background: #fdeaf3;
+  border-radius: 16px;
+  padding: 14px 18px;
+  margin: 10px 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+.reveal-a {
+  display: none;
+  padding: 4px 18px 14px;
+}
+.reveal-open .reveal-a {
+  display: block;
+}
+.reveal-open .reveal-q {
+  background: #f9d9e8;
+}
+
+/* ---------- Steps ---------- */
+ol.steps {
+  counter-reset: step;
+  list-style: none;
+  padding: 0;
+}
+ol.steps li {
+  position: relative;
+  background: #f8f1fb;
+  border-radius: 16px;
+  padding: 16px 18px 16px 62px;
+  margin: 12px 0;
+  font-weight: 600;
+}
+ol.steps li::before {
+  counter-increment: step;
+  content: counter(step);
+  position: absolute;
+  left: 14px;
+  top: 14px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--blue);
+  color: #fff;
+  font-family: var(--font-fun);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+/* ---------- Mission tracker ---------- */
+.mission {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 4px;
+}
+.mission input {
+  width: 28px;
+  height: 28px;
+  flex: none;
+  cursor: pointer;
+  accent-color: var(--green);
+}
+.mission label {
+  font-weight: 700;
+  cursor: pointer;
+}
+.progress-wrap {
+  background: #eee;
+  border-radius: 999px;
+  height: 22px;
+  overflow: hidden;
+  margin: 8px 0;
+}
+.progress-bar {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, var(--mint), var(--green));
+  transition: width 0.4s ease;
+}
+
+/* ---------- Quiz ---------- */
+.quiz .opt {
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin: 8px 0;
+  background: #f8f1fb;
+  border: 3px solid transparent;
+  border-radius: 16px;
+  padding: 14px 18px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: var(--font-read);
+}
+.quiz .opt:hover {
+  border-color: var(--blue);
+}
+.quiz .opt.right {
+  background: #e5f9ec;
+  border-color: var(--green);
+}
+.quiz .opt.wrong {
+  background: #ffe9f0;
+  border-color: var(--coral);
+}
+.quiz .feedback {
+  font-weight: 800;
+  margin-top: 10px;
+  min-height: 26px;
+}
+
+/* ---------- Links / videos ---------- */
+.linklist {
+  list-style: none;
+  padding: 0;
+}
+.linklist li {
+  margin: 10px 0;
+}
+.linklist a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  font-weight: 800;
+  color: var(--ink);
+  background: #f8f1fb;
+  border-radius: 14px;
+  padding: 12px 16px;
+}
+.linklist a:hover {
+  background: #fdeaf3;
+}
+.linklist .ic {
+  font-size: 22px;
+}
+.watch-note {
+  font-size: 15px;
+  color: #7a5a00;
+  background: #fff1dc;
+  border-radius: 12px;
+  padding: 8px 12px;
+  display: inline-block;
+}
+
+/* ---------- Deliverable box ---------- */
+.deliverable {
+  background: linear-gradient(135deg, #fff, #fff0f0);
+  border: 4px dashed var(--yellow);
+}
+
+/* ---------- Sticker pop ---------- */
+.sticker-pop {
+  position: fixed;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: rgba(58, 46, 77, 0.45);
+  z-index: 50;
+}
+.sticker-pop.show {
+  display: flex;
+}
+.sticker-card {
+  background: #fff;
+  border-radius: 30px;
+  padding: 34px 40px;
+  text-align: center;
+  box-shadow: var(--shadow-lift);
+  max-width: 380px;
+}
+.sticker-card .big {
+  font-size: 90px;
+}
+
+/* ---------- Footer ---------- */
+.foot {
+  text-align: center;
+  margin-top: 40px;
+  font-weight: 700;
+  color: #8a8aa0;
+}
+
+/* ---------- Motion safety (house rule) ---------- */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* wiggle for mascot */
+@keyframes wiggle {
+  0%,
+  100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(4deg);
+  }
+}
+.mascot {
+  animation: wiggle 3s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 520px) {
+  body {
+    font-size: 18px;
+  }
+  .wrap {
+    padding: 16px 12px 60px;
+  }
+  .card {
+    padding: 18px;
+  }
+}
+
+/* =======================================================================
+   PLATO ENHANCEMENTS — read-aloud, MAGIC, Open-Claude, journal, sim, streak
+   ======================================================================= */
+
+/* Floating helper buttons */
+.floaties {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 40;
+}
+.floaty {
+  font-family: var(--font-fun);
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 999px;
+  padding: 12px 18px;
+  color: #fff;
+  box-shadow: var(--shadow-lift);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.floaty.read {
+  background: var(--purple);
+}
+.floaty.magic {
+  background: var(--blue);
+}
+.floaty.reading {
+  background: var(--coral);
+}
+
+/* Open-Claude button next to copy */
+.openclaude {
+  margin-top: 14px;
+  margin-left: 8px;
+  font-family: var(--font-fun);
+  font-weight: 700;
+  background: #fff;
+  color: #3a2258;
+  border: none;
+  border-radius: 999px;
+  padding: 9px 18px;
+  cursor: pointer;
+  font-size: 16px;
+  text-decoration: none;
+  display: inline-block;
+}
+.openclaude:hover {
+  background: #fbeaf3;
+}
+
+/* Modal (MAGIC) */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(58, 46, 77, 0.5);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 60;
+  padding: 16px;
+}
+.modal.show {
+  display: flex;
+}
+.modal-card {
+  background: #fff;
+  border-radius: 28px;
+  padding: 28px;
+  max-width: 560px;
+  box-shadow: var(--shadow-lift);
+  max-height: 88vh;
+  overflow: auto;
+}
+.magic-row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  background: #f8f1fb;
+  border-radius: 16px;
+  padding: 12px 14px;
+  margin: 8px 0;
+}
+.magic-row .big {
+  font-family: var(--font-fun);
+  font-size: 30px;
+  color: var(--blue);
+  flex: none;
+  width: 34px;
+  text-align: center;
+}
+
+/* Simulated Claude mini-chat */
+.simchat {
+  background: #3a2258;
+  border-radius: 20px;
+  padding: 16px;
+  color: #f5e9ff;
+}
+.simchat .log {
+  min-height: 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.simchat .bub {
+  border-radius: 14px;
+  padding: 10px 14px;
+  max-width: 85%;
+  line-height: 1.4;
+}
+.simchat .me {
+  background: var(--blue);
+  align-self: flex-end;
+}
+.simchat .ai {
+  background: #4a2e68;
+  align-self: flex-start;
+}
+.simchat .row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.simchat .try {
+  font-family: var(--font-read);
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  background: var(--yellow);
+  color: #3a2a00;
+  border: none;
+  border-radius: 999px;
+  padding: 8px 14px;
+}
+
+/* Journal */
+.journal textarea {
+  width: 100%;
+  min-height: 90px;
+  border-radius: 16px;
+  border: 3px solid var(--mint);
+  padding: 14px;
+  font-family: var(--font-read);
+  font-size: 18px;
+  resize: vertical;
+}
+.journal .saved {
+  color: var(--green);
+  font-weight: 800;
+  min-height: 22px;
+}
+
+/* Streak chip */
+.streak-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-fun);
+  font-weight: 700;
+  background: #fff1d6;
+  color: #a56b00;
+  border-radius: 999px;
+  padding: 8px 16px;
+}
+
+/* Champion badges (hub) */
+.badges {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 8px 0 4px;
+}
+.badge {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #eee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  box-shadow: inset 0 0 0 4px #ddd;
+}
+.badge.earned {
+  background: #fff4d6;
+  box-shadow: inset 0 0 0 4px var(--yellow);
+}
+
+/* Warmup rep */
+.rep {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #f8f1fb;
+  border-radius: 16px;
+  padding: 14px;
+  margin: 10px 0;
+}
+.rep .n {
+  font-family: var(--font-fun);
+  background: var(--purple);
+  color: #fff;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+.rep.done {
+  background: #e5f9ec;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mascot {
+    animation: none !important;
+  }
+}
+
+/* Floaties: compact + out of the way on small screens */
+@media (max-width: 520px) {
+  .floaties {
+    right: 8px;
+    bottom: 8px;
+    flex-direction: row;
+    gap: 6px;
+  }
+  .floaty {
+    font-size: 13px;
+    padding: 8px 12px;
+    opacity: 0.93;
+  }
+}

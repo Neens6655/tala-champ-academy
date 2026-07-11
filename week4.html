@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Week 4 · Make & Share 🖼️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="week4">
+<div class="wrap">
+
+  <div class="topbar">
+    <a class="backlink" href="index.html">🏠 Home</a>
+    <span class="spacer"></span>
+    <span class="pill blue">WEEK 4</span>
+  </div>
+
+  <div class="topbar" style="gap:18px">
+    <span class="guru-here"></span>
+    <div class="speech">Final week, {{NAME}}! 🌟 This week Claude helps with videos and chores, and helps you make your very own <b>Art Page</b> to share with everyone!</div>
+  </div>
+
+  <div class="card panel-tip" style="text-align:center;padding:14px">
+    🎯 <b>This week's goal:</b> your very own Art Page! <a class="backlink" href="gallery.html#week4">👀 See an example first →</a>
+  </div>
+
+  <div class="card panel-tip">
+    <span class="pill yellow">📺 WATCH & LEARN</span>
+    <p class="watch-note">👨‍👩‍👧 Grown-up: preview first.</p>
+    <ul class="linklist">
+      <li><a href="https://www.youtube.com/results?search_query=how+to+summarize+a+youtube+video+with+ai" target="_blank"><span class="ic">▶️</span> Video: "Summarize a YouTube video with AI"</a></li>
+      <li><a href="https://www.youtube.com/results?search_query=how+to+make+a+simple+web+page+with+ai+for+kids" target="_blank"><span class="ic">▶️</span> Video: "Make a simple web page with Claude"</a></li>
+    </ul>
+  </div>
+
+  <!-- YOUTUBE -->
+  <div class="card panel-do">
+    <span class="pill mint">📼 MISSION 1</span>
+    <h2>Make Claude watch a video for you</h2>
+    <p>Got a long YouTube video? Claude can give you the short version! Find a video with a grown-up (maybe a dance or art tutorial!), copy its link (the web address), then:</p>
+    <div class="prompt">
+      <span class="label">Video summary prompt</span>
+      <div class="text">Here is a YouTube link: [PASTE THE LINK HERE]. Please watch it and tell me the 3 most important things it says, in simple words for a kid. Add an emoji for each.</div>
+      <button class="copybtn">📋 Copy this prompt</button>
+    </div>
+    <div class="reveal">
+      <div class="reveal-q">How do I copy a YouTube link? 👉 Tap</div>
+      <div class="reveal-a">Under the video there's a <b>Share</b> button. Tap it, then tap <b>Copy</b>. Now paste it into Claude where it says [PASTE THE LINK HERE]. Ask a grown-up to help the first time! 😊</div>
+    </div>
+    <p class="watch-note">💡 Some Claude versions can't open links. If it can't, paste the video's <b>description</b> or ask a grown-up to turn on web/YouTube tools.</p>
+  </div>
+
+  <!-- AUTOMATE -->
+  <div class="card">
+    <span class="pill blue">🤖 MISSION 2</span>
+    <h2>Claude does helpful jobs for you</h2>
+    <p>"Automate" is a big word that means <b>“let the computer do the boring bits.”</b> Try these helpers:</p>
+    <div class="prompt">
+      <span class="label">Homework helper</span>
+      <div class="text">Make me a fun weekly homework and chores checklist I can tick off. Include: reading, tidying my room, and practising my cartwheel or my song. Make it colourful with emojis.</div>
+      <button class="copybtn">📋 Copy this prompt</button>
+    </div>
+    <div class="prompt">
+      <span class="label">Packing helper</span>
+      <div class="text">Make me a packing list for a fun weekend trip. Sort it into: clothes, fun stuff, and don't-forget things. Add emojis.</div>
+      <button class="copybtn">📋 Copy this prompt</button>
+    </div>
+  </div>
+
+  <!-- BUILD -->
+  <div class="card">
+    <span class="pill coral">🎨 MISSION 3 — YOUR BIG SHOW</span>
+    <h2>Make your OWN Art Page!</h2>
+    <p>Claude can build a little page to share your art — you don't need to know anything technical at all! Copy this and watch the magic:</p>
+    <div class="prompt">
+      <span class="label">Art Page prompt</span>
+      <div class="text">Build me a fun one-page Art Gallery all about me, {{NAME}}. Put my name in big sparkly letters, 3 things I love ({{TEAM}}, art, and music), my favourite colour, and describe 3 pictures I made with a title for each. Give me the full HTML in one file so a grown-up can save it and open it.</div>
+      <button class="copybtn">📋 Copy this prompt</button>
+    </div>
+    <div class="panel-safe card" style="margin:14px 0">
+      <b>🧑‍💻 How to open your Art Page:</b> A grown-up copies the code, pastes it into a plain text file, saves it as <b>myartpage.html</b>, and double-clicks it. Boom — your Art Page opens! 🌐
+    </div>
+    <div class="reveal">
+      <div class="reveal-q">Want to change your Art Page? 👉 Tap</div>
+      <div class="reveal-a">Tell Claude what to change! Try: <i>“Make the background pink”</i> or <i>“Add a picture of my medal.”</i> Claude gives you new code. This is exactly how real website builders work! 😎</div>
+    </div>
+    <div class="prompt">
+      <span class="label">Bonus: make a song instead</span>
+      <div class="text">Instead of a page, help me write a short, happy song about {{TEAM}} and being a champion. Give it a simple tune I can hum, with a chorus I can sing with my family!</div>
+      <button class="copybtn">📋 Copy this prompt</button>
+    </div>
+    <p class="watch-note">🎵 Prefer music? Ask Claude for a song instead of a page — then visit the Creator Lab (with a grown-up) to hear it read aloud or turned into real music!</p>
+  </div>
+
+  <div class="card">
+    <h2>🧠 Mini Quiz</h2>
+    <div class="quiz" data-yes="You're officially a Claude builder!">
+      <p><b>What does "automate" mean?</b></p>
+      <button class="opt">A robot from space</button>
+      <button class="opt" data-correct="true">Let the computer do the boring jobs for you</button>
+      <button class="opt">A type of dance move</button>
+      <div class="feedback"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>✅ My Missions</h2>
+    <div class="progress-wrap"><div class="progress-bar"></div></div>
+    <div class="mission"><input type="checkbox" id="w4m1"><label for="w4m1">Claude summarized a YouTube video for me 📼</label></div>
+    <div class="mission"><input type="checkbox" id="w4m2"><label for="w4m2">I made a fun checklist with Claude 🤖</label></div>
+    <div class="mission"><input type="checkbox" id="w4m3"><label for="w4m3">I made my own Art Page with Claude 🎨</label></div>
+    <div class="mission"><input type="checkbox" id="w4m4"><label for="w4m4">I got the quiz right 🧠</label></div>
+    <div class="mission"><input type="checkbox" id="w4m5"><label for="w4m5">I showed my Art Page to my family ⭐</label></div>
+  </div>
+
+  <div class="card deliverable">
+    <span class="pill coral">🏆 FINAL PRIZE</span>
+    <h2>Your Art Page, ready to share!</h2>
+    <p>Your Week 4 prize is the coolest one: a real Art Page you made yourself. Save it, open it, and show everyone. You made that! 🌟</p>
+  </div>
+
+  <!-- CERTIFICATE -->
+  <div class="card deliverable" style="text-align:center">
+    <span class="pill yellow">🎓 GRADUATION</span>
+    <h2>Claude Academy Certificate</h2>
+    <div class="guru-big" style="display:flex;justify-content:center"></div>
+    <p style="font-size:24px"><b>This certifies that</b></p>
+    <p class="fun" style="font-size:40px;color:var(--coral)">{{NAME}}</p>
+    <p style="font-size:22px">is now a <b>Creativity Champion &amp; AI Star</b>! 🏆<br>You can research, plan, create, and share amazing things. Amazing!</p>
+    <button class="btn btn-big green" onclick="window.print()">🖨️ Print my certificate</button>
+  </div>
+
+  <div class="card panel-grown">
+    <span class="pill purple">👨‍👩‍👧 GROWN-UP CORNER</span>
+    <p>Making her own Art Page is the "wow" moment — most kids are amazed a chat can create something real and shareable. If image/link tools aren't on your plan, the HTML build still works everywhere. Consider keeping a folder of everything {{NAME}} made across all 4 weeks as a keepsake. 💛</p>
+  </div>
+
+  <div style="text-align:center;margin-top:24px">
+    <a class="btn btn-big blue" href="index.html">🏠 Back to the Academy map</a>
+  </div>
+
+  <div class="foot">Week 4 of 4 · You did it! · {{GURU}} · Claude Academy</div>
+</div>
+
+<div class="sticker-pop" id="stickerPop">
+  <div class="sticker-card">
+    <div class="big">🎓</div>
+    <h2 class="fun">YOU GRADUATED!</h2>
+    <p>Incredible, {{NAME}}! You finished the whole Academy. <b>⭐⭐⭐</b></p>
+    <button class="btn green" onclick="hideSticker()">I'm a Claude pro! 🎉</button>
+  </div>
+</div>
+
+<script src="config.js"></script>
+<script src="academy.js"></script>
+</body>
+</html>

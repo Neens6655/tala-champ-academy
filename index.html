@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tala's Claude Academy ⭐</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="hub">
+<div class="wrap">
+
+  <div class="topbar">
+    <span class="guru-here"></span>
+    <span class="brand">Claude Academy</span>
+    <span class="spacer"></span>
+    <button class="btn coral" onclick="resetAcademy()">🔄 Start Over</button>
+  </div>
+
+  <div class="hero">
+    <div class="guru-big" style="display:flex;justify-content:center"></div>
+    <h1>Hi {{NAME}}! 👋</h1>
+    <p>I'm <b>{{GURU}}</b>, and I need a <b>Champion</b>. That's YOU! ⭐ Learn to use <b>Claude</b> — a super-smart AI helper — and earn <b>4 quest badges</b>. Master all four and you become a <b>Claude Champion</b>! Ready?</p>
+    <div class="badges" id="badges"></div>
+    <p style="font-size:16px;margin-top:6px"><span class="streak-chip" id="streakChip">🔥 0-day warmup streak</span></p>
+  </div>
+
+  <div class="card panel-grown" style="text-align:center">
+    <span class="pill purple">⭐ START HERE — BE A SAFETY CHAMPION</span>
+    <h2>Be Smart &amp; Safe with AI</h2>
+    <p>Before the fun missions, learn {{GURU}}'s biggest secrets: how AI works, when it's wrong, and how to stay safe. This makes you a true Safety Champion! 🌟</p>
+    <a class="btn btn-big purple" href="smart-safe.html">Learn the secrets 🛡️</a>
+  </div>
+
+  <div class="card panel-tip" style="text-align:center">
+    <span class="pill yellow">🎁 SNEAK PEEK</span>
+    <h2>See what you'll build!</h2>
+    <p>Take a peek at your prizes <b>before</b> you make them — plus cool AI &amp; art projects other people made. 🌍</p>
+    <a class="btn btn-big yellow" href="gallery.html">Show me! 🎁</a>
+  </div>
+
+  <div class="card panel-do" style="text-align:center">
+    <span class="pill mint">⚡ DO THIS EVERY DAY</span>
+    <h2>5-Minute Warmups</h2>
+    <p>Little bits of practice make you a Claude champion fast. Do one warmup a day to grow your 🔥 streak!</p>
+    <a class="btn btn-big green" href="warmups.html">Start today's warmup ⚡</a>
+  </div>
+
+  <div class="card panel-tip">
+    <h2>🗺️ How the Academy works</h2>
+    <p>There are <b>4 weeks</b>. Each week is a mission. When you finish a mission you win up to <b>⭐⭐⭐ three stars</b> and a sticker! At the end of every week you <b>make something real</b> to show your family.</p>
+    <p><b>Tip:</b> Do one week at a time. There's no rush. Ask a grown-up whenever you get stuck. 💛</p>
+  </div>
+
+  <h2 class="fun" style="text-align:center;font-size:30px">Pick your mission ⬇️</h2>
+  <div class="weekgrid">
+
+    <a class="weekcard" href="week1.html" data-week="1">
+      <span class="num">WEEK 1</span>
+      <span class="emoji">🤝</span>
+      <h3>Meet Claude</h3>
+      <p>Set it up and learn to chat with your new AI buddy.</p>
+      <div class="stars">☆☆☆</div>
+    </a>
+
+    <a class="weekcard" href="week2.html" data-week="2">
+      <span class="num">WEEK 2</span>
+      <span class="emoji">🤸</span>
+      <h3>Research Buddy</h3>
+      <p>Compare {{TEAM}} &amp; {{RIVAL}} stars, and learn any new skill fast.</p>
+      <div class="stars">☆☆☆</div>
+    </a>
+
+    <a class="weekcard" href="week3.html" data-week="3">
+      <span class="num">WEEK 3</span>
+      <span class="emoji">🎨</span>
+      <h3>Planner &amp; Maker</h3>
+      <p>Plan a {{TRIP}} trip, make art &amp; a craft-stall catalog.</p>
+      <div class="stars">☆☆☆</div>
+    </a>
+
+    <a class="weekcard" href="week4.html" data-week="4">
+      <span class="num">WEEK 4</span>
+      <span class="emoji">🖼️</span>
+      <h3>Make &amp; Share</h3>
+      <p>Make your own Art Page or song, and share it with everyone!</p>
+      <div class="stars">☆☆☆</div>
+    </a>
+
+  </div>
+
+  <div class="card panel-grown" style="margin-top:34px">
+    <span class="pill purple">👨‍👩‍👧 GROWN-UP CORNER</span>
+    <h2>Please read this first</h2>
+    <ul>
+      <li><b>Sit with {{NAME}}.</b> This course is built for a child and a grown-up to do <i>together</i>. Claude accounts are for ages 18+, so it should be <b>your</b> account and your supervision.</li>
+      <li><b>Preview every video.</b> Each week links to a YouTube <i>search</i> (always up to date). Watch the video yourself first before pressing play for {{NAME}}.</li>
+      <li><b>Personal info stays secret.</b> Teach {{NAME}} to never type real full names, address, school, or passwords into any chat.</li>
+      <li><b>Progress saves on THIS device only</b> (in the browser). Different iPad vs laptop = different stars. That's normal.</li>
+      <li>Everything here works offline by double-click — no installing needed for the Academy itself.</li>
+    </ul>
+  </div>
+
+  <div class="foot">Made with 💛 for {{NAME}} · {{GURU}} · Claude Academy</div>
+</div>
+
+<script src="config.js"></script>
+<script src="academy.js"></script>
+</body>
+</html>
